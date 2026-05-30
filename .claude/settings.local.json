@@ -1,9 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "WebFetch(domain:www.figma.com)",
-      "WebFetch(domain:embed.figma.com)",
-      "Bash(npm run *)"
-    ]
-  }
-}
